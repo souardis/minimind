@@ -4,3 +4,7 @@ __pycache__/
 out
 website/
 docs-minimind/
+.venv/
+dataset/*.jsonl
+checkpoints/
+dataset/raw/
